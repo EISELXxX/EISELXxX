@@ -4,7 +4,7 @@
 
 **17-year-old student from Kazakhstan · Future AI student**
 
-`Curiosity drives me. Building things keeps me learning.`
+`oformleno chatgpt`
 
 ![Kazakhstan](https://img.shields.io/badge/Kazakhstan-0E7490?style=flat-square)
 ![Grade 11](https://img.shields.io/badge/Grade%2011-334155?style=flat-square)
