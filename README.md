@@ -49,8 +49,7 @@ Python is the programming language I know. I use Codex for most of the coding in
 
 <div align="center">
 
-**Stay curious. Keep learning. Build something real.**
+**koreec, lublu aruzhan**
 
-<sub>Work in progress — just like me.</sub>
 
 </div>
