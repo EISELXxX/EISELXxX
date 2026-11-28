@@ -30,7 +30,11 @@ Right now, I'm actively preparing for IELTS and the Unified National Testing (UN
 
 Python is the programming language I know. I use Codex for most of the coding in my projects, while I focus on ideas, planning, design, testing and improving the result. I'm learning more about software development along the way.
 
-### 03 / Current focus
+### 03 / First commercial opportunity
+
+I'm currently exploring an opportunity to take on a commercial software project with potential earnings of **over ₸1,000,000**. Nothing is confirmed yet, but it's an exciting chance to turn my passion for technology into real-world experience while still in high school.
+
+### 04 / Current focus
 
 | Area | Goal |
 | :--- | :--- |
@@ -40,7 +44,7 @@ Python is the programming language I know. I use Codex for most of the coding in
 | Artificial Intelligence | Study AI at a university in Astana |
 | Languages | Keep improving my English |
 
-### 04 / Selected repositories
+### 05 / Selected repositories
 
 - [learning-journey](https://github.com/EISELXxX/learning-journey) — a record of my learning and growth.
 - [EISELXxX.github.io](https://github.com/EISELXxX/EISELXxX.github.io) — my GitHub Pages repository.
