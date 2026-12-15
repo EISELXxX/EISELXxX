@@ -1,59 +1,41 @@
-<div align="center">
+<img src="assets/irtysh.svg" width="100%" alt="David Pak · Pavlodar, Kazakhstan">
 
-# Hi, I'm David Pak
+**Student · Product builder · Aspiring AI engineer**
 
-**17-year-old student from Kazakhstan · Future AI student**
+I'm 17 and in my final year of high school. Two questions have shaped my work so far. How can someone find a teacher in decades of school photographs? And when I get a practice question wrong, what should I study next?
 
-`oformleno chatgpt`
+## Featured projects
 
-![Kazakhstan](https://img.shields.io/badge/Kazakhstan-0E7490?style=flat-square)
-![Grade 11](https://img.shields.io/badge/Grade%2011-334155?style=flat-square)
-![AI enthusiast](https://img.shields.io/badge/AI%20enthusiast-2563EB?style=flat-square)
+### [School Remembers](https://github.com/EISELXxX/school-remembers)
 
-</div>
+I built a digital museum for my school in Pavlodar. I collect stories, check captions and design ways to explore the archive. Visitors can search **91 stories** by name or year. If a date is uncertain, the record stays visible in a separate section.
 
----
+The museum placed **third in a regional competition**. I also released a standalone starter with fictional records so another school can try the software with its own collection.
 
-### 01 / About me
+**[Visit the museum](https://school-remembers-david.pages.dev/)** · [Starter 1.0.0](https://github.com/EISELXxX/school-remembers/releases/tag/starter-v1.0.0) · [Guide for schools](https://github.com/EISELXxX/school-remembers/blob/main/SCHOOLS.md)
 
-I'm a 17-year-old 11th-grade student from Kazakhstan. I've been using computers for all kinds of things since I was four, and that curiosity has grown into a genuine interest in technology, artificial intelligence and building software.
+### [ENTcord](https://github.com/EISELXxX/orbit-ent)
 
-I enjoy learning, coming up with my own ideas and turning them into real projects. I'm also learning English and have studied Korean in the past.
+I'm preparing for Kazakhstan's Unified National Testing (ЕНТ). I built ENTcord to connect lessons, worked examples, quizzes and spaced review in one place.
 
-Right now, I'm actively preparing for IELTS and the Unified National Testing (UNT). My goal is to study Artificial Intelligence at a university in Astana.
+One detail I care about is what happens when a connection drops. The browser queues a flashcard rating, and the server checks its ID so a retry won't count twice toward the next review.
 
-### 02 / How I build
+[<img src="https://raw.githubusercontent.com/EISELXxX/orbit-ent/166c5180bc77f106b2d02912909f33f56439ed8b/docs/assets/lesson.png" width="100%" alt="ENTcord lesson showing how four lights encode a binary number">](https://github.com/EISELXxX/orbit-ent#try-the-demo)
 
-![Python](https://img.shields.io/badge/Python-learning-3776AB?style=flat-square&logo=python&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-AI--assisted%20development-334155?style=flat-square)
-![GitHub](https://img.shields.io/badge/GitHub-projects-181717?style=flat-square&logo=github&logoColor=white)
+**[Run the local demo](https://github.com/EISELXxX/orbit-ent#try-the-demo)** · [Review queue](https://github.com/EISELXxX/orbit-ent/blob/main/apps/web/src/outbox.ts) · [Test assembly with Z3](https://github.com/EISELXxX/orbit-ent/blob/main/apps/api/learning/assessment.py)
 
-Python is the programming language I know. I use Codex for most of the coding in my projects, while I focus on ideas, planning, design, testing and improving the result. I'm learning more about software development along the way.
+### More projects
 
-### 03 / First commercial opportunity
+- **[iStudy Platform](https://github.com/EISELXxX/istudy-platform)** — An independent IELTS school demo. A student, teacher and manager each see a different side of the same course.
+- **[MEDLINE Demo](https://github.com/EISELXxX/medline-demo)** — A mobile prototype for finding a doctor, checking availability and trying a simulated payment and consultation in Expo and React Native.
+- **[Weekend Postcard](https://github.com/EISELXxX/weekend-postcard)** — A pixel-art invitation with a runaway button, a maze and a chase across an SVG map. The riverside scene uses Canvas and sprite animation.
 
-I'm currently exploring an opportunity to take on a commercial software project with potential earnings of **over ₸1,000,000**. Nothing is confirmed yet, but it's an exciting chance to turn my passion for technology into real-world experience while still in high school.
+## How I build
 
-### 04 / Current focus
+I decide what to build, sketch the user flows, make architecture choices and test the results. I use ChatGPT to explore ideas and Codex for much of the implementation and debugging.
 
-| Area | Goal |
-| :--- | :--- |
-| Education | Prepare for UNT and IELTS |
-| Programming | Improve my Python skills |
-| Projects | Turn ideas into useful, working products |
-| Artificial Intelligence | Study AI at a university in Astana |
-| Languages | Keep improving my English |
+**Open source.** I maintain the original code for School Remembers and ENTcord under MIT. Both have English and Russian documentation and automated tests in GitHub Actions. Feedback on [keyboard navigation](https://github.com/EISELXxX/school-remembers/blob/main/tests/quality.spec.js) or the [ENTcord demo](https://github.com/EISELXxX/orbit-ent/blob/main/CONTRIBUTING.md) is welcome.
 
-### 05 / Selected repositories
+**Project stack.** The museum uses JavaScript modules. ENTcord pairs a React 19 and TypeScript PWA with Django and PostgreSQL. It uses FSRS for review scheduling and supports OCR during content import.
 
-- [learning-journey](https://github.com/EISELXxX/learning-journey) — a record of my learning and growth.
-- [EISELXxX.github.io](https://github.com/EISELXxX/EISELXxX.github.io) — my GitHub Pages repository.
-
----
-
-<div align="center">
-
-**koreec, lublu aruzhan**
-
-
-</div>
+**What I'm learning.** I'm studying Python and algorithms while preparing for the ЕНТ and IELTS. I plan to study AI or computer science in 2027. One question I want to explore is how well a review schedule predicts which cards I'll still remember a week later.
